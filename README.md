@@ -1,13 +1,8 @@
-### Hi there, I'm Mohsin Shaikh 👋
+### Hi, I'm Mohsin Shaikh 👋
 
-## Passionate Developer and Open Source Enthusiast
+I'm a Technical Lead at eAppSys, currently working on CoreUI. I work mostly with React, JavaScript, PHP and Python, and I use AI tools as part of how I build. In 2027, I want to write about what I learn using AI tools on real projects.
 
-- 🔭 Currently building an [Expense Tracker](https://github.com/mohsin-shaikh/expense-tracker) for the web using [Filament Admin](https://github.com/laravel-filament/filament). Also working on a side project featuring [ReactFlow](https://reactflow.dev).
-- 👯 Open to collaboration on projects involving PHP, JavaScript, and Python.
-- 🥅 2026 Goals: Make meaningful contributions to Open Source projects.
-- 📫 Reach me at: mohsinshaikh78601@gmail.com
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: Coding is my happy place! 😍
+I'm open to collaborating on projects in any of these. You can reach me at mohsinshaikh78601@gmail.com.
 
 <!-- ### Connect with me:
 
