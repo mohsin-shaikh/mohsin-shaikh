@@ -16,4 +16,4 @@ I work mostly with React, TypeScript, PHP and Python, and I use AI tools as part
 
 I'm open to collaborating on projects like these.
 
-[LinkedIn](https://www.linkedin.com/in/mohsin-shaikh-zuupee/) · [X](https://x.com/_mohsin_shaikh) · [Email](mailto:mohsinshaikh78601@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/-mohsin-shaikh/) · [X](https://x.com/_mohsin_shaikh) · [Email](mailto:mohsinshaikh78601@gmail.com)
